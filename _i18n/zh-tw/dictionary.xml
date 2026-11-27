@@ -970,4 +970,9 @@
   <block id="0e2a3e89ca2c83708a2742cd6031fe16" category="paragraph">Cloud Volumes ONTAP 9.18.1 P8 修補程式現已可在 AWS、Azure 和 Google Cloud 中部署和升級。主控台將提示您將現有系統升級至此修補程式版本。</block>
   <block id="a5757ef07045a814bda504c5b48177c6" category="inline-link-macro">檢視 P8 修補程式中已修正的錯誤清單</block>
   <block id="6020dcfe4f106cb3cd59aeb31f8e5f46" category="paragraph"><block ref="53e62ad0ffb60e135f8e2d7df62916ff" category="inline-link-macro-rx"></block>（需要登入 NetApp Support Site）。</block>
+  <block id="b7e7cce9b948c22a6cfb11d082edd1bb" category="section-title">9.18.1P8HF1（2026年11月2日）</block>
+  <block id="9fa1211adfeb854dbe61422ca2b3c600" category="paragraph">適用於所有雲端供應商的 Cloud Volumes ONTAP 9.18.1P8HF1 修補程式現已發布。此修補程式與 ONTAP 9.18.1 Hotfix 相容。</block>
+  <block id="8ad3eb5eca42a4379abc9f1c9a2f829a" category="paragraph">對於您的 Cloud Volumes ONTAP 系統，控制台可能會提示您升級到此 Hotfix。但是，此 Hotfix 僅在控制台代理程式版本為 4.12.0 或更新版本時才支援。如果控制台代理程式版本低於 4.12.0，請忽略此提示。</block>
+  <block id="08853958e0db62fd50058fd45b355d7a" category="inline-link-macro">Console 代理 4.12.0</block>
+  <block id="8e8b20b71032c4ee10ed609d1fc74995" category="paragraph"><block ref="8e8b20b71032c4ee10ed609d1fc74995" category="inline-link-macro-rx"></block></block>
 </blocks>
