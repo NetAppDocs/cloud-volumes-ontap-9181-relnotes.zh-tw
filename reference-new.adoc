@@ -20,6 +20,26 @@ summary: Cloud Volumes ONTAP 9.18.1 包含一項新的增強功能。
 
 
 
+[[9-18-1-p9-30-november-2026]]
+== 9.18.1 P9（2026年11月30日）
+
+Cloud Volumes ONTAP 9.18.1 P9 修補程式現已可在 AWS、Azure 和 Google Cloud 中部署和升級。主控台將提示您將現有系統升級至此修補程式版本。
+
+link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/downloads-tab/download/62632/9.18.1P9["檢視 P9 修補程式中已修正的錯誤清單"^]（需要登入 NetApp Support Site）。
+
+
+
+[[9-18-1p8hf2-30-november-2026]]
+== 9.18.1P8HF2（2026年11月30日）
+
+適用於所有雲端供應商的 Cloud Volumes ONTAP 9.18.1P8HF2 修補程式現已發布。此修補程式與 ONTAP 9.18.1 Hotfix 相容。
+
+對於您的 Cloud Volumes ONTAP 系統，控制台可能會提示您升級到此 Hotfix。但是，此 Hotfix 僅在控制台代理程式版本為 4.12.0 或更新版本時才支援。如果控制台代理程式版本低於 4.12.0，請忽略此提示。
+
+link:https://docs.netapp.com/us-en/console-setup-admin/whats-new.html#console-agent-4-12-0["Console 代理 4.12.0"^]
+
+
+
 [[9-18-1p8hf1-2-november-2026]]
 == 9.18.1P8HF1（2026年11月2日）
 
